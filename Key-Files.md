@@ -28,20 +28,25 @@ CATCACAGAATTGATGAGCGTGGAGTGAACGGAACTGATTCTCGAGATGAACCAACAAGA
 ```
 
 ### augustus.hints.gtf 
+```
 pycn_heli.0392	AUGUSTUS	gene	1	4781	0.95	+	.	g1
 pycn_heli.0392	AUGUSTUS	transcript	1	4781	0.95	+	g1.t1
 pycn_heli.0392	AUGUSTUS	intron	1	4506	0.95	+	.	transcript_id "g1.t1"; gene_id "g1";
+```
 
 ### interproscan.gff3
+```
 ##gff-version 3
 ##feature-ontology http://song.cvs.sourceforge.net/viewvc/song/ontology/sofa.obo?revision=1.269
 ##interproscan-version 5.61-93.0
+```
 
 ### interproscan.tsv
+```
 g3531.t1	e585d160537c159881dfb8cf27e10150	635	CDD	cd13970ABC1_ADCK3	288	537	2.58694E-146	T	19-04-2023	IPR034646	ADCK3-like domain	-
 g3531.t1	e585d160537c159881dfb8cf27e10150	635	PANTHER	PTHR43851	-	6	633	8.3E-243	T	19-04-2023	-	-
 g3531.t1	e585d160537c159881dfb8cf27e10150	635	MobiDBLite	mobidb-lite	consensus disorder prediction	151	176	-	T	19-04-2023	-	-
-
+```
 
 # Project Sequence trimmed reads:    
 Summer 2021 trimmed RNAseq reads (Raven):     
